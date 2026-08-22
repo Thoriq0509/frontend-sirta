@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentasi | SIRTA</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CSS SIRTA -->
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-brand">
+            <i class="bi bi-buildings"></i>
+            <span>SIRTA</span>
+        </div>
+
+        <div class="sidebar-menu">
+            <div class="menu-title">Menu Utama</div>
+            <a href="../html/dashboard.html">
+                <i class="bi bi-grid-1x2-fill"></i><span>Dashboard</span>
+            </a>
+            <a href="../html/pengumuman.html">
+                <i class="bi bi-megaphone-fill"></i><span>Pengumuman</span>
+            </a>
+            <a href="../html/kegiatan.html">
+                <i class="bi bi-calendar-event-fill"></i><span>Jadwal Kegiatan</span>
+            </a>
+            <a href="../html/pengurus.html">
+                <i class="bi bi-people-fill"></i><span>Data Pengurus</span>
+            </a>
+            <a href="../html/dokumentasi.html" class="active">
+                <i class="bi bi-images"></i><span>Dokumentasi</span>
+            </a>
+            <a href="../html/pengaduan.html">
+                <i class="bi bi-chat-left-text-fill"></i><span>Pengaduan Warga</span>
+            </a>
+
+            <div class="menu-title mt-4">Pengaturan</div>
+            <a href="../html/profil.html">
+                <i class="bi bi-person-circle"></i><span>Profil Admin</span>
+            </a>
+        </div>
+
+        <div class="logout">
+            <a href="#">
+                <i class="bi bi-box-arrow-left"></i><span>Logout</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- OVERLAY MOBILE -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <div class="d-flex align-items-center gap-2">
+                <button class="mobile-menu" id="mobileMenu" type="button">
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="topbar-title">Dokumentasi</div>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+                <div>
+                    <div class="admin-name">Admin SIRTA</div>
+                    <div class="admin-role">Administrator</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="content">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center mb-4 gap-3">
+                <div>
+                    <div class="welcome-title">Galeri Dokumentasi</div>
+                    <div class="welcome-text">Kelola arsip foto, video, dan link Google Drive kegiatan warga.</div>
+                </div>
+                <button class="btn btn-primary shadow-sm">
+                    <i class="bi bi-cloud-arrow-up-fill me-1"></i> Tambah Dokumentasi
+                </button>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600&q=80" class="card-img-top object-fit-cover" alt="Kerja Bakti" style="height: 200px;">
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 shadow"><i class="bi bi-camera-fill me-1"></i> Foto</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold mb-1">Kerja Bakti Lingkungan</h5>
+                            <p class="text-muted small mb-3"><i class="bi bi-calendar3 me-1"></i> 24 Agustus 2026</p>
+                            <p class="card-text text-secondary" style="font-size: 0.9rem;">Kegiatan gotong royong membersihkan selokan dan pemotongan rumput.</p>
+                            <a href="#" class="btn btn-outline-secondary btn-sm w-100 mt-2 text-start"><i class="bi bi-google"></i> <span class="ms-1">Lihat di Google Drive</span></a>
+                        </div>
+                        <div class="card-footer bg-white border-top-0 d-flex gap-2 pb-3 px-3">
+                            <button class="btn btn-warning btn-sm flex-fill text-white"><i class="bi bi-pencil-square"></i> Edit</button>
+                            <button class="btn btn-danger btn-sm flex-fill"><i class="bi bi-trash"></i> Hapus</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const mobileMenu = document.getElementById("mobileMenu");
+        const sidebar = document.getElementById("sidebar");
+        const sidebarOverlay = document.getElementById("sidebarOverlay");
+        mobileMenu.addEventListener("click", function () {
+            sidebar.classList.toggle("show");
+            sidebarOverlay.classList.toggle("show");
+        });
+        sidebarOverlay.addEventListener("click", function () {
+            sidebar.classList.remove("show");
+            sidebarOverlay.classList.remove("show");
+        });
+    </script>
+</body>
+</html>

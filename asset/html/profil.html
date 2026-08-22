@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Admin | SIRTA</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CSS SIRTA -->
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         SIDEBAR
+    ===================================================== -->
+    <div class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <i class="bi bi-buildings"></i>
+            <span>SIRTA</span>
+        </div>
+
+        <div class="sidebar-menu">
+            <div class="menu-title">Menu Utama</div>
+
+            <!-- Dashboard -->
+            <a href="dashboard.html">
+                <i class="bi bi-grid-1x2-fill"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <!-- Pengumuman -->
+            <a href="pengumuman.html">
+                <i class="bi bi-megaphone-fill"></i>
+                <span>Pengumuman</span>
+            </a>
+
+            <!-- Kegiatan -->
+            <a href="kegiatan.html">
+                <i class="bi bi-calendar-event-fill"></i>
+                <span>Jadwal Kegiatan</span>
+            </a>
+
+            <!-- Pengurus -->
+            <a href="pengurus.html">
+                <i class="bi bi-people-fill"></i>
+                <span>Data Pengurus</span>
+            </a>
+
+            <!-- Dokumentasi -->
+            <a href="dokumentasi.html">
+                <i class="bi bi-images"></i>
+                <span>Dokumentasi</span>
+            </a>
+
+            <!-- Pengaduan -->
+            <a href="pengaduan.html">
+                <i class="bi bi-chat-left-text-fill"></i>
+                <span>Pengaduan Warga</span>
+            </a>
+
+            <div class="menu-title mt-4">Pengaturan</div>
+
+            <!-- Profil Admin (Active) -->
+            <a href="profil.html" class="active">
+                <i class="bi bi-person-circle"></i>
+                <span>Profil Admin</span>
+            </a>
+        </div>
+
+        <div class="logout">
+            <a href="#">
+                <i class="bi bi-box-arrow-left"></i>
+                <span>Logout</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- =====================================================
+         OVERLAY MOBILE
+    ===================================================== -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ===================================================== -->
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+        <div class="topbar">
+            <div class="d-flex align-items-center gap-3">
+                <!-- Tombol Hamburger -->
+                <button class="mobile-menu" id="mobileMenu" type="button">
+                    <i class="bi bi-list"></i>
+                </button>
+                <div class="topbar-title">
+                    Profil Admin
+                </div>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+                <div>
+                    <div class="admin-name">Admin SIRTA</div>
+                    <div class="admin-role">Administrator</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="content">
+
+            <!-- HEADER KONTEN -->
+            <div class="mb-4">
+                <div class="welcome-title">Pengaturan Profil</div>
+                <div class="welcome-text">Kelola informasi data diri dan keamanan akun Anda.</div>
+            </div>
+
+            <!-- =================================================
+                 LAYOUT PROFIL (Bootstrap Grid)
+            ================================================== -->
+            <div class="row g-4">
+
+                <!-- BAGIAN KIRI: FOTO PROFIL -->
+                <div class="col-12 col-lg-4">
+                    <div class="card border-0 shadow-sm rounded-4 text-center p-4">
+                        <div class="card-body">
+                            <!-- Foto Profil -->
+                            <div class="position-relative d-inline-block mb-3">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto Admin" class="rounded-circle object-fit-cover border border-4 border-white shadow-sm" style="width: 150px; height: 150px;">
+                                <!-- Ikon Kamera -->
+                                <button class="btn btn-primary rounded-circle position-absolute bottom-0 end-0 shadow" style="width: 40px; height: 40px; padding: 0; line-height: 1;">
+                                    <i class="bi bi-camera-fill"></i>
+                                </button>
+                            </div>
+
+                            <h5 class="fw-bold mb-1">Admin SIRTA</h5>
+                            <p class="text-muted mb-3">Administrator Sistem</p>
+                            
+                            <p class="text-secondary small mb-0">
+                                Gunakan foto dengan format .JPG atau .PNG dengan ukuran maksimal 2MB.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BAGIAN KANAN: FORM DATA & PASSWORD -->
+                <div class="col-12 col-lg-8">
+                    
+                    <!-- KARTU 1: DATA DIRI -->
+                    <div class="card border-0 shadow-sm rounded-4 mb-4">
+                        <div class="card-header bg-white border-bottom-0 pt-4 pb-0 px-4">
+                            <h5 class="fw-bold"><i class="bi bi-person-vcard me-2 text-primary"></i>Data Diri</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold">Nama Lengkap</label>
+                                        <input type="text" class="form-control" value="Admin SIRTA" placeholder="Masukkan nama lengkap">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold">Alamat Email</label>
+                                        <input type="email" class="form-control" value="admin@sirta.com" placeholder="contoh@email.com">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold">Nomor WhatsApp</label>
+                                        <input type="text" class="form-control" value="081234567890" placeholder="0812xxxx">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-semibold">Hak Akses</label>
+                                        <input type="text" class="form-control bg-light" value="Administrator" readonly>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-end mt-4">
+                                    <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- KARTU 2: UBAH PASSWORD -->
+                    <div class="card border-0 shadow-sm rounded-4">
+                        <div class="card-header bg-white border-bottom-0 pt-4 pb-0 px-4">
+                            <h5 class="fw-bold"><i class="bi bi-shield-lock me-2 text-warning"></i>Ubah Kata Sandi</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <form>
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Kata Sandi Saat Ini</label>
+                                    <input type="password" class="form-control" placeholder="Masukkan kata sandi lama">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold">Kata Sandi Baru</label>
+                                    <input type="password" class="form-control" placeholder="Masukkan kata sandi baru">
+                                </div>
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold">Konfirmasi Kata Sandi Baru</label>
+                                    <input type="password" class="form-control" placeholder="Ulangi kata sandi baru">
+                                </div>
+                                <div class="d-flex justify-content-end">
+                                    <button type="submit" class="btn btn-warning text-white">Perbarui Kata Sandi</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- End of Kolom Kanan -->
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- =========================
+         SIDEBAR MOBILE JS
+    ========================== -->
+    <script>
+        const mobileMenu = document.getElementById("mobileMenu");
+        const sidebar = document.getElementById("sidebar");
+        const sidebarOverlay = document.getElementById("sidebarOverlay");
+
+        // BUKA SIDEBAR
+        mobileMenu.addEventListener("click", function () {
+            sidebar.classList.toggle("show");
+            sidebarOverlay.classList.toggle("show");
+        });
+
+        // TUTUP SIDEBAR SAAT OVERLAY DIKLIK
+        sidebarOverlay.addEventListener("click", function () {
+            sidebar.classList.remove("show");
+            sidebarOverlay.classList.remove("show");
+        });
+
+        // TUTUP SIDEBAR SETELAH PILIH MENU DI HP
+        const sidebarLinks = sidebar.querySelectorAll("a");
+        sidebarLinks.forEach(function (link) {
+            link.addEventListener("click", function () {
+                sidebar.classList.remove("show");
+                sidebarOverlay.classList.remove("show");
+            });
+        });
+    </script>
+</body>
+</html>
